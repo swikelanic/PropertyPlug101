@@ -1,0 +1,4 @@
+/* The decorative star is intentionally hidden at every viewport size. */
+.banner-star {
+  display: none !important;
+}
