@@ -1,0 +1,114 @@
+/* A focused editorial layout for the About Us page. */
+.about-promise {
+  background:
+    radial-gradient(circle at 82% 15%, #5d7957 0, transparent 32%),
+    linear-gradient(135deg, #1c3023, #294534 55%, #1e3527);
+}
+
+.about-promise::before {
+  content: '';
+  position: absolute;
+  inset: 22px;
+  border: 1px solid rgba(214, 231, 196, .13);
+  pointer-events: none;
+}
+
+.about-promise-inner {
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 52px;
+  max-width: 1120px;
+  padding-top: 74px;
+  padding-bottom: 74px;
+}
+
+.about-promise-mark {
+  width: 205px;
+  height: 205px;
+  background: rgba(255, 255, 255, .025);
+  box-shadow: 0 0 0 18px rgba(218, 235, 206, .06), 0 0 0 42px rgba(218, 235, 206, .035);
+}
+
+.about-promise-inner > div:last-child > p {
+  position: relative;
+  max-width: 620px;
+  margin: 0;
+  padding: 14px 0 14px 49px;
+  border-top: 1px solid rgba(222, 235, 216, .18);
+  color: #e7eee4;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.about-promise-inner > div:last-child > p::before {
+  position: absolute;
+  left: 0;
+  top: 16px;
+  color: #b9dd8d;
+  font: 700 10px var(--display);
+  letter-spacing: 1.4px;
+}
+
+.about-promise-inner > div:last-child > p:nth-of-type(1)::before { content: '01'; }
+.about-promise-inner > div:last-child > p:nth-of-type(2)::before { content: '02'; }
+.about-promise-inner > div:last-child > p:nth-of-type(3)::before { content: '03'; }
+
+.about-promise-inner > div:last-child > p:nth-of-type(3) {
+  margin-bottom: 23px;
+  border-bottom: 1px solid rgba(222, 235, 216, .18);
+  color: #cfe2bc;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.55;
+}
+
+.about-commitment {
+  position: relative;
+  overflow: hidden;
+  max-width: 1160px;
+  margin: 76px auto;
+  padding: 67px 7.5%;
+  border: 1px solid #e1e8d9;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #f2f5ec 0%, #fff 58%, #edf4e7 100%);
+}
+
+.about-commitment::after {
+  content: 'PP101';
+  position: absolute;
+  right: -18px;
+  bottom: -35px;
+  color: rgba(99, 131, 87, .08);
+  font: 800 135px/.8 var(--display);
+  letter-spacing: -11px;
+  pointer-events: none;
+}
+
+.about-commitment .eyebrow,
+.about-commitment h2,
+.about-commitment > p,
+.about-commitment .about-motto { position: relative; z-index: 1; }
+
+.about-commitment h2 { max-width: 620px; margin-bottom: 25px; }
+.about-commitment > p { max-width: 680px; font-size: 13px; line-height: 1.9; }
+
+.about-motto {
+  width: min(100%, 690px);
+  margin-top: 32px;
+  padding: 25px 29px;
+  border: 0;
+  border-left: 4px solid #a5c77e;
+  border-radius: 0 8px 8px 0;
+  background: rgba(255, 255, 255, .74);
+  box-shadow: 0 12px 28px rgba(49, 76, 48, .08);
+}
+
+@media (max-width: 700px) {
+  .about-promise::before { inset: 12px; }
+  .about-promise-inner { gap: 35px; padding-top: 55px; padding-bottom: 55px; }
+  .about-promise-mark { width: 120px; height: 120px; }
+  .about-promise-inner > div:last-child > p { padding-left: 40px; font-size: 11px; }
+  .about-promise-inner > div:last-child > p:nth-of-type(3) { font-size: 15px; }
+  .about-commitment { margin: 52px 5%; padding: 46px 8%; border-radius: 10px; }
+  .about-commitment::after { font-size: 90px; right: -12px; bottom: -24px; }
+}
